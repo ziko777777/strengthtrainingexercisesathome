@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Strength Training Exercises at Home | Build Muscle Without a Gym</title>
+<meta name="description" content="Discover effective strength training exercises you can do at home. No gym required. Build muscle, burn fat, and get stronger with our expert-guided programs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0f;
+  --surface: #111118;
+  --surface2: #1a1a24;
+  --surface3: #222230;
+  --text: #e8e8f0;
+  --muted: #8888a0;
+  --dim: #555570;
+  --accent: #00d4aa;
+  --accentDark: #00b894;
+  --glow: rgba(0,212,170,0.15);
+  --border: rgba(255,255,255,0.06);
+  --card: rgba(255,255,255,0.03);
+  --font: 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  --r: 12px;
+  --rl: 16px;
+  --rxl: 24px;
+  --t: all 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+ul{list-style:none}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section-padding{padding:100px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 32px;font-family:var(--font);font-size:15px;font-weight:600;border-radius:var(--r);border:none;cursor:pointer;transition:var(--t);letter-spacing:-0.01em}
+.btn-primary{background:var(--accent);color:var(--bg);box-shadow:0 4px 20px rgba(0,212,170,0.25)}
+.btn-primary:hover{background:var(--accentDark);transform:translateY(-2px);box-shadow:0 8px 30px rgba(0,212,170,0.35)}
+.btn-secondary{background:var(--surface2);color:var(--text);border:1px solid var(--border)}
+.btn-secondary:hover{background:var(--surface3);border-color:var(--dim);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.btn-outline:hover{background:var(--accent);color:var(--bg)}
+.btn-sm{padding:10px 24px;font-size:14px}
+.btn-full{width:100%}
+
+.navbar{position:fixed;top:0;left:0;right:0;z-index:1000;padding:16px 0;transition:var(--t);background:transparent}
+.navbar.scrolled{background:rgba(10,10,15,0.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:12px 0}
+.nav-container{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;letter-spacing:-0.03em}
+.logo-icon{font-size:24px}
+.logo-accent{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:8px}
+.nav-link{padding:8px 16px;font-size:14px;font-weight:500;color:var(--muted);border-radius:8px;transition:var(--t)}
+.nav-link:hover{color:var(--text);background:var(--card)}
+.nav-cta{background:var(--accent);color:var(--bg)!important;font-weight:600}
+.nav-cta:hover{background:var(--accentDark)}
+.mobile-toggle{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.mobile-toggle span{display:block;width:24px;height:2px;background:var(--text);border-radius:2px;transition:var(--t)}
+
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:140px 0 80px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(0,212,170,0.08) 0%,transparent 60%),radial-gradient(ellipse 60% 40% at 80% 50%,rgba(0,212,170,0.04) 0%,transparent 50%);z-index:0}
+.hero-content{position:relative;z-index:1;max-width:800px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:var(--card);border:1px solid var(--border);border-radius:100px;font-size:14px;font-weight:500;color:var(--accent);margin-bottom:32px}
+.hero-title{font-size:clamp(36px,6vw,72px);font-weight:900;line-height:1.05;letter-spacing:-0.04em;margin-bottom:24px}
+.text-accent{background:linear-gradient(135deg,var(--accent),#00b4d8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-subtitle{font-size:clamp(16px,2vw,20px);color:var(--muted);max-width:600px;margin:0 auto 40px;line-height:1.7}
+.hero-cta-group{display:flex;gap:16px;justify-content:center;margin-bottom:60px;flex-wrap:wrap}
+.hero-stats{display:flex;justify-content:center;gap:48px;padding-top:40px;border-top:1px solid var(--border)}
+.stat{display:flex;flex-direction:column;align-items:center;gap:4px}
+.stat-number{font-size:32px;font-weight:800;color:var(--accent);letter-spacing:-0.02em}
+.stat-label{font-size:14px;color:var(--muted);font-weight:500}
+.hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--dim);font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:0.1em}
+.scroll-arrow{width:20px;height:20px;border-right:2px solid var(--dim);border-bottom:2px solid var(--dim);transform:rotate(45deg);animation:bounce 2s infinite}
+@keyframes bounce{0%,20%,50%,80%,100%{transform:rotate(45deg) translateY(0)}40%{transform:rotate(45deg) translateY(6px)}60%{transform:rotate(45deg) translateY(3px)}}
+
+.section-header{text-align:center;max-width:640px;margin:0 auto 64px}
+.section-tag{display:inline-block;padding:6px 16px;background:var(--card);border:1px solid var(--border);border-radius:100px;font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:20px}
+.section-title{font-size:clamp(28px,4vw,44px);font-weight:800;letter-spacing:-0.03em;margin-bottom:16px;line-height:1.15}
+.section-desc{font-size:17px;color:var(--muted);line-height:1.7}
+.section-cta{text-align:center;margin-top:48px}
+
+.benefits{background:var(--surface)}
+.benefits-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.benefit-card{padding:32px;background:var(--surface2);border:1px solid var(--border);border-radius:var(--rl);transition:var(--t)}
+.benefit-card:hover{transform:translateY(-4px);border-color:rgba(0,212,170,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.4)}
+.benefit-icon{font-size:36px;margin-bottom:20px}
+.benefit-card h3{font-size:18px;font-weight:700;margin-bottom:12px;letter-spacing:-0.01em}
+.benefit-card p{font-size:15px;color:var(--muted);line-height:1.6}
+
+.exercises{background:var(--bg)}
+.filter-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:48px;flex-wrap:wrap}
+.filter-btn{padding:10px 24px;background:var(--card);border:1px solid var(--border);border-radius:100px;color:var(--muted);font-family:var(--font);font-size:14px;font-weight:500;cursor:pointer;transition:var(--t)}
+.filter-btn:hover,.filter-btn.active{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.exercises-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.exercise-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--rl);overflow:hidden;transition:var(--t)}
+.exercise-card:hover{transform:translateY(-4px);border-color:rgba(0,212,170,0.15);box-shadow:0 8px 32px rgba(0,0,0,0.4)}
+.exercise-card.hidden{display:none}
+.exercise-image{position:relative;aspect-ratio:16/10}
+.exercise-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+.exercise-emoji{font-size:56px;filter:grayscale(0.3);transition:var(--t)}
+.exercise-card:hover .exercise-emoji{filter:grayscale(0);transform:scale(1.1)}
+.chest-bg{background:linear-gradient(135deg,#1a0a1a,#2a1020)}
+.legs-bg{background:linear-gradient(135deg,#0a1a1a,#102a25)}
+.back-bg{background:linear-gradient(135deg,#0a0a1a,#151530)}
+.core-bg{background:linear-gradient(135deg,#1a150a,#2a2010)}
+.arms-bg{background:linear-gradient(135deg,#1a0a0a,#2a1515)}
+.exercise-difficulty{position:absolute;top:12px;right:12px;padding:4px 12px;border-radius:100px;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.05em}
+.exercise-difficulty.easy{background:rgba(0,212,170,0.15);color:var(--accent)}
+.exercise-difficulty.medium{background:rgba(255,193,7,0.15);color:#ffc107}
+.exercise-difficulty.hard{background:rgba(244,67,54,0.15);color:#f44336}
+.exercise-info{padding:24px}
+.exercise-info h3{font-size:18px;font-weight:700;margin-bottom:8px;letter-spacing:-0.01em}
+.exercise-info p{font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.exercise-meta{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--dim)}
+
+.programs{background:var(--surface)}
+.programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.program-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--rl);padding:32px;display:flex;flex-direction:column;transition:var(--t);position:relative;overflow:hidden}
+.program-card:hover{transform:translateY(-4px);border-color:rgba(0,212,170,0.15);box-shadow:0 8px 32px rgba(0,0,0,0.4)}
+.program-card.featured{border-color:var(--accent);box-shadow:0 0 40px var(--glow)}
+.program-badge{position:absolute;top:0;right:0;padding:6px 16px;background:var(--accent);color:var(--bg);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;border-bottom-left-radius:var(--r)}
+.program-header{margin-bottom:24px}
+.program-header h3{font-size:22px;font-weight:800;margin-bottom:8px;letter-spacing:-0.02em}
+.program-level{font-size:14px;color:var(--muted);font-weight:500}
+.program-details{flex:1;margin-bottom:24px}
+.program-details ul{display:flex;flex-direction:column;gap:12px}
+.program-details li{font-size:15px;color:var(--muted);line-height:1.5}
+.program-footer{display:flex;align-items:center;justify-content:space-between;padding-top:24px;border-top:1px solid var(--border)}
+.program-price{font-size:28px;font-weight:800;color:var(--accent)}
+
+.equipment{background:var(--bg)}
+.equipment-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.equipment-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--rl);overflow:hidden;transition:var(--t)}
+.equipment-card:hover{transform:translateY(-4px);border-color:rgba(0,212,170,0.15);box-shadow:0 8px 32px rgba(0,0,0,0.4)}
+.equipment-image{aspect-ratio:4/3}
+.equipment-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;background:var(--surface3)}
+.equipment-emoji{font-size:64px;filter:grayscale(0.3);transition:var(--t)}
+.equipment-card:hover .equipment-emoji{filter:grayscale(0);transform:scale(1.1)}
+.equipment-info{padding:24px}
+.equipment-info h3{font-size:17px;font-weight:700;margin-bottom:4px;letter-spacing:-0.01em}
+.equipment-price{font-size:15px;font-weight:700;color:var(--accent);margin-bottom:12px;display:block}
+.equipment-info p{font-size:14px;color:var(--muted);line-height:1.6;margin-bottom:16px}
+.equipment-link{font-size:14px;font-weight:600;color:var(--accent);transition:var(--t)}
+.equipment-link:hover{color:var(--accentDark)}
+
+.testimonials{background:var(--surface)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testimonial-card{background:var(--surface2);border:1px solid var(--border);border-radius:var(--rl);padding:32px;transition:var(--t)}
+.testimonial-card:hover{border-color:rgba(0,212,170,0.1)}
+.testimonial-stars{color:#ffc107;font-size:18px;letter-spacing:2px;margin-bottom:16px}
+.testimonial-text{font-size:16px;line-height:1.7;color:var(--text);margin-bottom:24px;font-style:italic}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.author-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--accent),#00b4d8);display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--bg)}
+.author-name{display:block;font-size:15px;font-weight:700}
+.author-detail{display:block;font-size:13px;color:var(--muted)}
+
+.about-cta{background:var(--bg)}
+.about-cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about-content h2{font-size:clamp(28px,3vw,40px);font-weight:800;margin-bottom:20px;letter-spacing:-0.03em;line-height:1.15}
+.about-content p{font-size:16px;color:var(--muted);line-height:1.7;margin-bottom:16px}
+.about-features{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.about-feature{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--text)}
+.feature-check{width:24px;height:24px;border-radius:50%;background:var(--accent);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0}
+.cta-box{background:var(--surface2);border:1px solid var(--border);border-radius:var(--rxl);padding:40px}
+.cta-box h3{font-size:24px;font-weight:800;margin-bottom:12px;letter-spacing:-0.02em}
+.cta-box>p{font-size:15px;color:var(--muted);margin-bottom:28px;line-height:1.6}
+.cta-form{display:flex;flex-direction:column;gap:16px}
+.cta-form input,.cta-form select{padding:14px 18px;background:var(--surface3);border:1px solid var(--border);border-radius:var(--r);color:var(--text);font-family:var(--font);font-size:15px;outline:none;transition:var(--t)}
+.cta-form input:focus,.cta-form select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--glow)}
+.cta-form input::placeholder{color:var(--dim)}
+.cta-form select option{background:var(--surface2);color:var(--text)}
+.form-note{font-size:12px;color:var(--dim);text-align:center;margin-top:16px}
+
+.footer{background:var(--surface);border-top:1px solid var(--border);padding:64px 0 32px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand .logo{margin-bottom:16px}
+.footer-brand p{font-size:15px;color:var(--muted);line-height:1.6;margin-bottom:20px}
+.social-links{display:flex;gap:12px}
+.social-links a{width:40px;height:40px;border-radius:50%;background:var(--surface2);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:18px;transition:var(--t)}
+.social-links a:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.footer-links h4{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;color:var(--text);margin-bottom:20px}
+.footer-links ul{display:flex;flex-direction:column;gap:12px}
+.footer-links a{font-size:15px;color:var(--muted);transition:var(--t)}
+.footer-links a:hover{color:var(--accent)}
+.footer-bottom{text-align:center;padding-top:32px;border-top:1px solid var(--border)}
+.footer-bottom p{font-size:14px;color:var(--dim)}
+
+@media(max-width:1024px){
+.benefits-grid{grid-template-columns:repeat(2,1fr)}
+.exercises-grid{grid-template-columns:repeat(2,1fr)}
+.programs-grid{grid-template-columns:1fr;max-width:500px;margin:0 auto}
+.equipment-grid{grid-template-columns:repeat(2,1fr)}
+.testimonials-grid{grid-template-columns:1fr;max-width:600px;margin:0 auto}
+.about-cta-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+.section-padding{padding:64px 0}
+.nav-links{position:fixed;top:0;right:-100%;width:280px;height:100vh;background:var(--surface);border-left:1px solid var(--border);flex-direction:column;padding:80px 24px 24px;gap:4px;transition:right 0.3s ease}
+.nav-links.open{right:0}
+.nav-link{width:100%;padding:12px 16px}
+.mobile-toggle{display:flex;z-index:1001}
+.mobile-toggle.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+.mobile-toggle.open span:nth-child(2){opacity:0}
+.mobile-toggle.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+.hero-stats{gap:24px}
+.stat-number{font-size:24px}
+.benefits-grid{grid-template-columns:1fr}
+.exercises-grid{grid-template-columns:1fr}
+.equipment-grid{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr;gap:32px}
+.hero-cta-group{flex-direction:column;align-items:center}
+.btn{width:100%;max-width:280px}
+}
+@media(max-width:480px){
+.hero{padding:120px 0 60px}
+.hero-badge{font-size:12px;padding:6px 14px}
+.benefit-card,.exercise-card,.program-card,.testimonial-card,.equipment-card,.cta-box{padding:24px}
+}
+</style>
+</head>
+<body>
+<nav class="navbar" id="navbar">
+<div class="container nav-container">
+<a href="#" class="logo"><span class="logo-icon">&#128170;</span><span class="logo-text">Strength<span class="logo-accent">Home</span></span></a>
+<button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#exercises" class="nav-link">Exercises</a></li>
+<li><a href="#programs" class="nav-link">Programs</a></li>
+<li><a href="#equipment" class="nav-link">Equipment</a></li>
+<li><a href="#about" class="nav-link">About</a></li>
+<li><a href="#contact" class="nav-link nav-cta">Get Started</a></li>
+</ul>
+</div>
+</nav>
+
+<section class="hero">
+<div class="hero-bg"></div>
+<div class="container hero-content">
+<div class="hero-badge">&#127968; No Gym Required</div>
+<h1 class="hero-title">Build Real Strength<br><span class="text-accent">From Your Living Room</span></h1>
+<p class="hero-subtitle">Expert-designed bodyweight and minimal-equipment workouts that deliver real results. Start your transformation today — no expensive membership needed.</p>
+<div class="hero-cta-group">
+<a href="#programs" class="btn btn-primary">Start Training Now</a>
+<a href="#exercises" class="btn btn-secondary">Browse Exercises</a>
+</div>
+<div class="hero-stats">
+<div class="stat"><span class="stat-number">150+</span><span class="stat-label">Exercises</span></div>
+<div class="stat"><span class="stat-number">12</span><span class="stat-label">Programs</span></div>
+<div class="stat"><span class="stat-number">50K+</span><span class="stat-label">Members</span></div>
+</div>
+</div>
+<div class="hero-scroll"><span>Scroll to explore</span><div class="scroll-arrow"></div></div>
+</section>
+
+<section class="benefits section-padding">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Why Train at Home?</span>
+<h2 class="section-title">The Smart Way to Get Strong</h2>
+<p class="section-desc">Skip the commute, the crowds, and the monthly fees. Home training is efficient, flexible, and surprisingly effective.</p>
+</div>
+<div class="benefits-grid">
+<div class="benefit-card"><div class="benefit-icon">&#9200;</div><h3>Train on Your Schedule</h3><p>Work out whenever it fits your day. No gym hours, no waiting for equipment, no excuses.</p></div>
+<div class="benefit-card"><div class="benefit-icon">&#128176;</div><h3>Save Hundreds Monthly</h3><p>All you need is your body and a few affordable basics. Invest in results, not memberships.</p></div>
+<div class="benefit-card"><div class="benefit-icon">&#127919;</div><h3>Zero Distractions</h3><p>Focus entirely on your workout. No social pressure, no comparing yourself to others.</p></div>
+<div class="benefit-card"><div class="benefit-icon">&#128200;</div><h3>Consistent Progress</h3><p>Remove the friction of "going to the gym" and build an unbreakable daily habit.</p></div>
+</div>
+</div>
+</section>
+
+<section class="exercises section-padding" id="exercises">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Exercise Library</span>
+<h2 class="section-title">150+ Exercises, Zero Equipment</h2>
+<p class="section-desc">Browse our complete collection of bodyweight and minimal-equipment exercises, organized by muscle group and difficulty.</p>
+</div>
+<div class="filter-tabs">
+<button class="filter-btn active" data-filter="all">All</button>
+<button class="filter-btn" data-filter="chest">Chest</button>
+<button class="filter-btn" data-filter="back">Back</button>
+<button class="filter-btn" data-filter="legs">Legs</button>
+<button class="filter-btn" data-filter="core">Core</button>
+<button class="filter-btn" data-filter="arms">Arms</button>
+</div>
+<div class="exercises-grid" id="exercisesGrid">
+<div class="exercise-card" data-category="chest">
+<div class="exercise-image"><div class="exercise-placeholder chest-bg"><span class="exercise-emoji">&#129306;</span></div><span class="exercise-difficulty easy">Beginner</span></div>
+<div class="exercise-info"><h3>Push-Up</h3><p>The classic bodyweight chest builder. Master the form and progress to harder variations.</p><div class="exercise-meta"><span>&#128170; Chest, Triceps</span><span>&#9201; 3 sets x 12 reps</span></div></div>
+</div>
+<div class="exercise-card" data-category="legs">
+<div class="exercise-image"><div class="exercise-placeholder legs-bg"><span class="exercise-emoji">&#129461;</span></div><span class="exercise-difficulty easy">Beginner</span></div>
+<div class="exercise-info"><h3>Bodyweight Squat</h3><p>Build powerful legs with the foundational squat movement. Essential for any program.</p><div class="exercise-meta"><span>&#128170; Quads, Glutes</span><span>&#9201; 4 sets x 15 reps</span></div></div>
+</div>
+<div class="exercise-card" data-category="back">
+<div class="exercise-image"><div class="exercise-placeholder back-bg"><span class="exercise-emoji">&#129421;</span></div><span class="exercise-difficulty medium">Intermediate</span></div>
+<div class="exercise-info"><h3>Pull-Up</h3><p>The king of back exercises. Use a doorway bar or any sturdy overhead surface.</p><div class="exercise-meta"><span>&#128170; Lats, Biceps</span><span>&#9201; 3 sets x 8 reps</span></div></div>
+</div>
+<div class="exercise-card" data-category="core">
+<div class="exercise-image"><div class="exercise-placeholder core-bg"><span class="exercise-emoji">&#128293;</span></div><span class="exercise-difficulty easy">Beginner</span></div>
+<div class="exercise-info"><h3>Plank</h3><p>Build a bulletproof core with this isometric hold. Progress from 30 seconds to 2+ minutes.</p><div class="exercise-meta"><span>&#128170; Core, Shoulders</span><span>&#9201; 3 sets x 45 sec</span></div></div>
+</div>
+<div class="exercise-card" data-category="arms">
+<div class="exercise-image"><div class="exercise-placeholder arms-bg"><span class="exercise-emoji">&#128170;</span></div><span class="exercise-difficulty medium">Intermediate</span></div>
+<div class="exercise-info"><h3>Diamond Push-Up</h3><p>Target your triceps with this advanced push-up variation. Great for arm definition.</p><div class="exercise-meta"><span>&#128170; Triceps, Chest</span><span>&#9201; 3 sets x 10 reps</span></div></div>
+</div>
+<div class="exercise-card" data-category="legs">
+<div class="exercise-image"><div class="exercise-placeholder legs-bg"><span class="exercise-emoji">&#127956;</span></div><span class="exercise-difficulty hard">Advanced</span></div>
+<div class="exercise-info"><h3>Pistol Squat</h3><p>The ultimate leg exercise. Build unilateral strength and balance with this single-leg squat.</p><div class="exercise-meta"><span>&#128170; Quads, Glutes, Balance</span><span>&#9201; 3 sets x 5 reps/leg</span></div></div>
+</div>
+</div>
+<div class="section-cta"><a href="#" class="btn btn-outline">View All 150+ Exercises &#8594;</a></div>
+</div>
+</section>
+
+<section class="programs section-padding" id="programs">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Training Programs</span>
+<h2 class="section-title">Follow a Proven Plan</h2>
+<p class="section-desc">Choose from our structured programs designed for every fitness level. Each includes daily workouts, progression tracking, and video guidance.</p>
+</div>
+<div class="programs-grid">
+<div class="program-card featured">
+<div class="program-badge">Most Popular</div>
+<div class="program-header"><h3>30-Day Home Strength</h3><p class="program-level">Beginner &#8226; 30 Days</p></div>
+<div class="program-details"><ul><li>&#9989; Daily 20-30 min workouts</li><li>&#9989; Zero equipment needed</li><li>&#9989; Progressive difficulty</li><li>&#9989; Video form guides</li><li>&#9989; Printable workout log</li></ul></div>
+<div class="program-footer"><span class="program-price">Free</span><a href="#" class="btn btn-primary btn-sm">Start Program</a></div>
+</div>
+<div class="program-card">
+<div class="program-header"><h3>Bodyweight Beast</h3><p class="program-level">Intermediate &#8226; 8 Weeks</p></div>
+<div class="program-details"><ul><li>&#9989; 4x weekly training split</li><li>&#9989; Advanced calisthenics</li><li>&#9989; Strength & skill focus</li><li>&#9989; Community support</li><li>&#9989; Progress tracking app</li></ul></div>
+<div class="program-footer"><span class="program-price">$29</span><a href="#" class="btn btn-outline btn-sm">Learn More</a></div>
+</div>
+<div class="program-card">
+<div class="program-header"><h3>Minimal Equipment Max</h3><p class="program-level">Advanced &#8226; 12 Weeks</p></div>
+<div class="program-details"><ul><li>&#9989; Dumbbells + bands only</li><li>&#9989; Hypertrophy focused</li><li>&#9989; Periodized training</li><li>&#9989; Nutrition guide included</li><li>&#9989; 1-on-1 email coaching</li></ul></div>
+<div class="program-footer"><span class="program-price">$49</span><a href="#" class="btn btn-outline btn-sm">Learn More</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="equipment section-padding" id="equipment">
+<div class="container">
+<div class="section-header">
+<span class="section-tag">Recommended Gear</span>
+<h2 class="section-title">Level Up Your Setup</h2>
+<p class="section-desc">You don't need much, but these affordable essentials can dramatically expand your exercise options and accelerate results.</p>
+</div>
+<div class="equipment-grid">
+<div class="equipment-card"><div class="equipment-image"><div class="equipment-placeholder"><span class="equipment-emoji">&#128682;</span></div></div><div class="equipment-info"><h3>Doorway Pull-Up Bar</h3><span class="equipment-price">~$25-40</span><p>Unlock back and bicep training instantly. No drilling required.</p><a href="#" class="equipment-link">See Top Picks &#8594;</a></div></div>
+<div class="equipment-card"><div class="equipment-image"><div class="equipment-placeholder"><span class="equipment-emoji">&#127947;</span></div></div><div class="equipment-info"><h3>Adjustable Dumbbells</h3><span class="equipment-price">~$80-150</span><p>One pair replaces an entire rack. Perfect for progressive overload.</p><a href="#" class="equipment-link">See Top Picks &#8594;</a></div></div>
+<div class="equipment-card"><div class="equipment-image"><div class="equipment-placeholder"><span class="equipment-emoji">&#129682;</span></div></div><div class="equipment-info"><h3>Resistance Bands Set</h3><span class="equipment-price">~$20-35</span><p>Incredibly versatile for assisted exercises and added resistance.</p><a href="#" class="equipment-link">See Top Picks &#8594;</a></div></div>
+<div class="equipment-card"><div class="equipment-image"><div class="equipment-placeholder"><span class="equipment-emoji">&#129496;</span></div></div><div class="equipment-info"><h3>Exercise Mat</h3><span class="equipment-price">~$20-40</span><p>Comfort and grip for floor exercises, stretching, and yoga flows.</p><a href="#" class="equipment-link">See Top Picks &#8594;</a></div></div>
+</div>
+</div>
+</section>
+
+<section class="testimonials section-padding">
+<div class="container">
+<div class="section-header"><span class="section-tag">Success Stories</span><h2 class="section-title">Real People, Real Results</h2></div>
+<div class="testimonials-grid">
+<div class="testimonial-card"><div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testimonial-text">"Lost 15 lbs in 8 weeks with the Bodyweight Beast program. Never thought I could get this strong without a gym."</p><div class="testimonial-author"><div class="author-avatar">MK</div><div class="author-info"><span class="author-name">Marcus K.</span><span class="author-detail">Completed 30-Day Program</span></div></div></div>
+<div class="testimonial-card"><div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testimonial-text">"As a busy dad, I needed something I could do in 20 minutes. This site gave me exactly that. My energy levels are through the roof."</p><div class="testimonial-author"><div class="author-avatar">JL</div><div class="author-info"><span class="author-name">James L.</span><span class="author-detail">Member since 2024</span></div></div></div>
+<div class="testimonial-card"><div class="testimonial-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="testimonial-text">"The exercise library alone is worth it. Every movement has clear instructions. Finally doing pull-ups after years of trying!"</p><div class="testimonial-author"><div class="author-avatar">SR</div><div class="author-info"><span class="author-name">Sarah R.</span><span class="author-detail">Advanced Program Graduate</span></div></div></div>
+</div>
+</div>
+</section>
+
+<section class="about-cta section-padding" id="about">
+<div class="container">
+<div class="about-cta-grid">
+<div class="about-content">
+<span class="section-tag">About Us</span>
+<h2>Built by Trainers, For Real Life</h2>
+<p>We believe fitness should fit your life — not the other way around. Our team of certified strength coaches designs every program around the reality of training at home.</p>
+<p>No gimmicks. No "get ripped in 7 days" nonsense. Just science-backed training that works.</p>
+<div class="about-features">
+<div class="about-feature"><span class="feature-check">&#10003;</span><span>Certified strength coaches</span></div>
+<div class="about-feature"><span class="feature-check">&#10003;</span><span>Evidence-based programming</span></div>
+<div class="about-feature"><span class="feature-check">&#10003;</span><span>Community of 50,000+ members</span></div>
+</div>
+</div>
+<div class="cta-box" id="contact">
+<h3>Start Your Free Program Today</h3>
+<p>Join 50,000+ members getting stronger at home. No credit card required.</p>
+<form class="cta-form" id="signupForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Email Address" required>
+<select required>
+<option value="" disabled selected>Current Fitness Level</option>
+<option value="beginner">Beginner (New to training)</option>
+<option value="intermediate">Intermediate (Some experience)</option>
+<option value="advanced">Advanced (Regular training)</option>
+</select>
+<button type="submit" class="btn btn-primary btn-full">Get My Free Program &#8594;</button>
+</form>
+<p class="form-note">&#128274; We respect your privacy. Unsubscribe anytime.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a href="#" class="logo"><span class="logo-icon">&#128170;</span><span class="logo-text">Strength<span class="logo-accent">Home</span></span></a>
+<p>Building real strength from real homes since 2023.</p>
+<div class="social-links">
+<a href="#" aria-label="Instagram">&#128247;</a>
+<a href="#" aria-label="YouTube">&#9654;</a>
+<a href="#" aria-label="TikTok">&#127925;</a>
+</div>
+</div>
+<div class="footer-links">
+<h4>Explore</h4>
+<ul>
+<li><a href="#exercises">Exercise Library</a></li>
+<li><a href="#programs">Training Programs</a></li>
+<li><a href="#equipment">Equipment Guide</a></li>
+<li><a href="#">Blog</a></li>
+</ul>
+</div>
+<div class="footer-links">
+<h4>Company</h4>
+<ul>
+<li><a href="#about">About Us</a></li>
+<li><a href="#">Coaches</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">Careers</a></li>
+</ul>
+</div>
+<div class="footer-links">
+<h4>Legal</h4>
+<ul>
+<li><a href="#">Privacy Policy</a></li>
+<li><a href="#">Terms of Service</a></li>
+<li><a href="#">Disclaimer</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom"><p>&#169; 2026 StrengthHome. All rights reserved.</p></div>
+</div>
+</footer>
+
+<script>
+const navbar=document.getElementById('navbar');
+const mobileToggle=document.getElementById('mobileToggle');
+const navLinks=document.getElementById('navLinks');
+window.addEventListener('scroll',()=>{if(window.scrollY>50){navbar.classList.add('scrolled')}else{navbar.classList.remove('scrolled')}});
+mobileToggle.addEventListener('click',()=>{navLinks.classList.toggle('open');mobileToggle.classList.toggle('open')});
+document.querySelectorAll('.nav-link').forEach(link=>{link.addEventListener('click',()=>{navLinks.classList.remove('open');mobileToggle.classList.remove('open')})});
+const filterBtns=document.querySelectorAll('.filter-btn');
+const exerciseCards=document.querySelectorAll('.exercise-card');
+filterBtns.forEach(btn=>{btn.addEventListener('click',()=>{filterBtns.forEach(b=>b.classList.remove('active'));btn.classList.add('active');const filter=btn.dataset.filter;exerciseCards.forEach(card=>{const category=card.dataset.category;if(filter==='all'||category===filter){card.classList.remove('hidden');card.style.opacity='0';card.style.transform='translateY(20px)';setTimeout(()=>{card.style.transition='all 0.4s cubic-bezier(0.4,0,0.2,1)';card.style.opacity='1';card.style.transform='translateY(0)'},50)}else{card.style.opacity='0';card.style.transform='translateY(20px)';setTimeout(()=>{card.classList.add('hidden')},300)}})})});
+const signupForm=document.getElementById('signupForm');
+signupForm.addEventListener('submit',(e)=>{e.preventDefault();const btn=signupForm.querySelector('button[type="submit"]');const originalText=btn.textContent;btn.textContent="✓ You're In!";btn.style.background='var(--accentDark)';setTimeout(()=>{btn.textContent=originalText;btn.style.background='';signupForm.reset()},3000)});
+const observerOptions={threshold:0.1,rootMargin:'0px 0px -50px 0px'};
+const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.style.opacity='1';entry.target.style.transform='translateY(0)'}})},observerOptions);
+document.querySelectorAll('.benefit-card,.exercise-card,.program-card,.testimonial-card,.equipment-card').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(30px)';el.style.transition='all 0.6s cubic-bezier(0.4,0,0.2,1)';observer.observe(el)});
+document.querySelectorAll('.benefits-grid,.exercises-grid,.programs-grid,.testimonials-grid,.equipment-grid').forEach(grid=>{Array.from(grid.children).forEach((item,index)=>{item.style.transitionDelay=`${index*0.1}s`})});
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{anchor.addEventListener('click',function(e){e.preventDefault();const target=document.querySelector(this.getAttribute('href'));if(target){target.scrollIntoView({behavior:'smooth',block:'start'})}})});
+const heroScroll=document.querySelector('.hero-scroll');
+window.addEventListener('scroll',()=>{if(window.scrollY>100){heroScroll.style.opacity='0';heroScroll.style.pointerEvents='none'}else{heroScroll.style.opacity='1';heroScroll.style.pointerEvents='auto'}});
+</script>
+</body>
+</html>
